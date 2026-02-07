@@ -1,0 +1,8 @@
+{
+  "name": "1 Del Mar School of English Speaking Lab",
+  "description": "An interactive English learning platform for students to practice speaking, writing, and vocabulary with AI-powered seaside tutoring.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
